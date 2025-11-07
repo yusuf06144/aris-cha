@@ -1,0 +1,2 @@
+# aris-cha
+yapay zeka
